@@ -1,0 +1,2 @@
+transaction_id,date,amount,category,description,payment_method
+1,2026-09-07,250.0,Food,Lunch,UPI
